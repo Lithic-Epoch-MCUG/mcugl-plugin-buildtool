@@ -1,4 +1,4 @@
-// MCUGL kernel client backed by @mcugl/frontpack-sdk.
+// MCUGL kernel client backed by @mcugl/plugin-sdk.
 //
 // The page is served by the launcher over the `mcugl` protocol (on Windows that
 // is http://mcugl.localhost/), so the Tauri IPC bridge injected by the host is
@@ -20,9 +20,9 @@ import {
   type LiquidGlassAppearance,
   type LiquidGlassRuntimeInfo,
   type LiquidGlassSurface,
-} from "@mcugl/frontpack-sdk";
+} from "@mcugl/plugin-sdk";
 
-// Every method in mcugl.kernel/v1 from @mcugl/frontpack-sdk.
+// Every method in mcugl.kernel/v1 from @mcugl/plugin-sdk.
 export const ALL_METHODS = KERNEL_METHODS;
 
 export {
